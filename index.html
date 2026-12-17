@@ -2,66 +2,199 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mintik | مینتیک</title>
-<meta name="description" content="مینتیک؛ ساخت ویدیو با هوش مصنوعی، ربات تلگرام و پروژه‌های دیجیتال.">
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#0b1020;color:#eef2ff;line-height:1.9}
-.wrap{max-width:980px;margin:auto;padding:24px}
-header{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
-.logo{font-size:28px;font-weight:900;letter-spacing:.5px}.logo span{color:#35e0c2}
-.badge{border:1px solid #2b3a67;border-radius:999px;padding:4px 14px;color:#aebadd;font-size:14px}
-.hero{text-align:center;padding:70px 10px 50px}
-.hero h1{font-size:52px;line-height:1.3;margin:0 0 14px}
-.hero h1 span{color:#35e0c2}
-.hero p{color:#b9c4e6;font-size:19px;max-width:640px;margin:auto}
-.btn{display:inline-block;margin-top:28px;background:#35e0c2;color:#06231d;font-weight:800;text-decoration:none;padding:12px 30px;border-radius:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;padding:30px 0}
-.card{background:#121a33;border:1px solid #22305c;border-radius:20px;padding:24px}
-.card h3{margin:0 0 8px;font-size:20px}.card p{color:#aebadd;margin:0}
-.icon{font-size:34px;margin-bottom:10px}
-section h2{text-align:center;font-size:30px;margin:40px 0 6px}
-.sub{text-align:center;color:#aebadd;margin:0}
-footer{text-align:center;color:#7e8bb5;padding:40px 0 20px;font-size:14px}
-a{color:#35e0c2}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mintik | مینتیک — هوش مصنوعی فارسی</title>
+<meta name="description" content="مینتیک؛ چت فارسی با مدل‌های رایگان هوش مصنوعی. سؤال بپرس، متن بنویس، ترجمه کن و ایده بگیر — بدون نیاز به فیلترشکن.">
+<meta name="theme-color" content="#070b16">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23070b16'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Arial' font-weight='900' fill='%2335e0c2' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="wrap">
-<header>
-  <div class="logo">Mintik<span>.</span></div>
-  <div class="badge">mintik.loc.cc</div>
+
+<!-- ===================== top bar ===================== -->
+<header class="topbar">
+  <a class="logo" href="#top" aria-label="مینتیک">
+    <span class="logo-mark">M</span>
+    <span class="logo-text">Mintik<small>مینتیک</small></span>
+  </a>
+  <nav class="topnav" aria-label="ناوبری اصلی">
+    <a href="#chat">چت</a>
+    <a href="#models">مدل‌ها</a>
+    <a href="#features">امکانات</a>
+    <a href="#pricing">تعرفه</a>
+    <a href="#faq">پرسش‌ها</a>
+  </nav>
+  <a class="btn btn-primary btn-small" href="#chat">شروع چت رایگان</a>
 </header>
 
-<div class="hero">
-  <h1>به <span>مینتیک</span> خوش آمدید</h1>
-  <p>اینجا خونه‌ی پروژه‌های دیجیتال مینتیکه؛ از ویدیوهای هوش مصنوعی و کانال‌های یوتیوب تا ربات‌های تلگرام و بازی‌سازی.</p>
-  <a class="btn" href="https://www.youtube.com/@azkojaamad">کانال یوتیوب «از کجا آمد؟»</a>
-</div>
+<main id="top">
 
-<section>
-  <h2>چه کارهایی می‌کنیم؟</h2>
-  <p class="sub">سه مسیر اصلی مینتیک</p>
-  <div class="grid">
-    <div class="card"><div class="icon">🎬</div><h3>ویدیو با هوش مصنوعی</h3><p>ساخت ویدیوهای کوتاه علمی و سرگرم‌کننده برای یوتیوب و اینستاگرام، با توضیح واقعی و دقیق.</p></div>
-    <div class="card"><div class="icon">🤖</div><h3>ربات تلگرام</h3><p>طراحی و ساخت ربات‌های تلگرامی کاربردی؛ از دستیار هوشمند تا فروشگاه و مدیریت کانال.</p></div>
-    <div class="card"><div class="icon">🎮</div><h3>بازی و پروژه دیجیتال</h3><p>ساخت بازی و ابزارهای تحت وب، قدم‌به‌قدم و با تست واقعی روی گوشی.</p></div>
-  </div>
-</section>
+  <!-- ===================== hero ===================== -->
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <p class="hero-badge">نسخه آزمایشی رایگان · بدون فیلترشکن</p>
+    <h1>با هوش مصنوعی،<br><span class="grad">فارسی حرف بزن</span></h1>
+    <p class="hero-sub">
+      مینتیک یک دستیار هوش مصنوعی فارسی است؛ سؤال بپرس، متن بنویس، ترجمه کن،
+      برای درس و کار ایده بگیر. چند مدل رایگان جهانی، در یک صفحه ساده.
+    </p>
+    <div class="hero-cta">
+      <a class="btn btn-primary btn-large" href="#chat">همین حالا چت کن</a>
+      <a class="btn btn-ghost btn-large" href="#models">مدل‌ها را ببین</a>
+    </div>
+    <ul class="hero-points">
+      <li>✓ فارسی روان</li>
+      <li>✓ ۱۴ مدل رایگان</li>
+      <li>✓ بدون ثبت‌نام برای شروع</li>
+    </ul>
+  </section>
 
-<section>
-  <h2>پروژه‌ها</h2>
-  <p class="sub">بعضی از کارهای در حال انجام</p>
-  <div class="grid">
-    <div class="card"><h3>از کجا آمد؟</h3><p>کانال یوتیوب فارسی؛ هر ویدیو یک سؤال، یک جواب علمی. <a href="https://www.youtube.com/@azkojaamad">مشاهده کانال</a></p></div>
-    <div class="card"><h3>Signalune</h3><p>کانال یوتیوب انگلیسی‌زبان مینتیک برای مخاطب جهانی.</p></div>
-    <div class="card"><h3>بازی شهرسازی</h3><p>بازی دوبعدی شهرسازی فارسی؛ شهرت رو بساز، مدیریت کن و بزرگش کن.</p></div>
-  </div>
-</section>
+  <!-- ===================== chat app ===================== -->
+  <section id="chat" class="chat-section" aria-label="چت با مینتیک">
+    <div class="chat-shell">
 
-<footer>
-  Mintik © 2026 — ساخته‌شده با ❤️ در ایران
+      <!-- sidebar -->
+      <aside class="chat-side" id="chatSide">
+        <button class="btn btn-primary btn-block" id="newChatBtn" type="button">＋ گفت‌وگوی تازه</button>
+        <p class="side-title">گفت‌وگوهای من</p>
+        <ul class="history-list" id="historyList"></ul>
+        <p class="side-note">گفت‌وگوها فقط روی همین دستگاه ذخیره می‌شوند.</p>
+      </aside>
+      <div class="side-backdrop" id="sideBackdrop" hidden></div>
+
+      <!-- main chat column -->
+      <div class="chat-main">
+        <div class="chat-head">
+          <button class="icon-btn only-mobile" id="sideToggle" type="button" aria-label="فهرست گفت‌وگوها">☰</button>
+          <label class="model-picker">
+            <span class="model-picker-label">مدل</span>
+            <select id="modelSelect" aria-label="انتخاب مدل هوش مصنوعی"></select>
+          </label>
+          <span class="backend-status" id="backendStatus" role="status"></span>
+        </div>
+
+        <div class="backend-banner" id="backendBanner" hidden>
+          <strong>سرور چت هنوز وصل نشده است.</strong>
+          <span>ظاهر سایت آماده است؛ به‌محض وصل شدن سرور، چت واقعی فعال می‌شود.</span>
+        </div>
+
+        <div class="messages" id="messages" aria-live="polite"></div>
+
+        <div class="composer-wrap">
+          <div class="chips" id="chips"></div>
+          <form class="composer" id="composer">
+            <textarea id="composerInput" rows="1" maxlength="8000"
+              placeholder="پیامت را فارسی بنویس… (Enter برای ارسال، Shift+Enter برای خط تازه)"
+              aria-label="متن پیام"></textarea>
+            <button class="send-btn" id="sendBtn" type="submit" aria-label="ارسال پیام">➤</button>
+          </form>
+          <p class="composer-note">مینتیک ممکن است اشتباه کند؛ پاسخ‌های مهم را خودت هم بررسی کن.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== models ===================== -->
+  <section id="models" class="section">
+    <h2>مدل‌های رایگان مینتیک</h2>
+    <p class="section-sub">همه این مدل‌ها از راه OpenRouter به‌صورت رایگان در دسترس‌اند. هر وقت خواستی، وسط گفت‌وگو مدل را عوض کن.</p>
+    <div class="model-grid" id="modelGrid"></div>
+    <p class="section-note">ساخت آهنگ و موسیقی با هوش مصنوعی به‌زودی به مینتیک اضافه می‌شود.</p>
+  </section>
+
+  <!-- ===================== features ===================== -->
+  <section id="features" class="section">
+    <h2>مینتیک چه کارهایی می‌کند؟</h2>
+    <p class="section-sub">سه قدم ساده: مدل را انتخاب کن، فارسی بنویس، جواب بگیر.</p>
+    <div class="feature-grid">
+      <article class="card">
+        <div class="card-icon">💬</div>
+        <h3>پرسش و پاسخ فارسی</h3>
+        <p>از سؤال درسی و علمی تا راهنمایی روزمره؛ به زبان ساده و روان جواب بگیر.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">✍️</div>
+        <h3>نوشتن و ویرایش متن</h3>
+        <p>کپشن، پیام رسمی، خلاصه، ایده محتوا و بازنویسی متن؛ فقط بگو چه می‌خواهی.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🌐</div>
+        <h3>ترجمه و یادگیری زبان</h3>
+        <p>متن را بین فارسی و انگلیسی و زبان‌های دیگر ترجمه کن و معنای جمله‌ها را یاد بگیر.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">💻</div>
+        <h3>کمک در برنامه‌نویسی</h3>
+        <p>کد بنویس، خطا را پیدا کن و مفهوم‌های برنامه‌نویسی را قدم‌به‌قدم یاد بگیر.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🎓</div>
+        <h3>کمک درسی</h3>
+        <p>درس‌ها را ساده توضیح می‌دهد، مثال می‌زند و برای امتحان تمرین می‌سازد.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">💡</div>
+        <h3>ایده‌پردازی</h3>
+        <p>برای ویدیو، کانال، کسب‌وکار یا پروژه‌ات ایده‌های تازه و کاربردی بگیر.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== pricing ===================== -->
+  <section id="pricing" class="section">
+    <h2>تعرفه</h2>
+    <p class="section-sub">مینتیک فعلاً در نسخه آزمایشی است.</p>
+    <div class="price-card">
+      <p class="price-badge">نسخه آزمایشی</p>
+      <p class="price-amount">رایگان</p>
+      <ul class="price-list">
+        <li>✓ چت با همه مدل‌های رایگان صفحه مدل‌ها</li>
+        <li>✓ بدون نیاز به ثبت‌نام برای شروع</li>
+        <li>✓ گفت‌وگوها روی دستگاه خودت ذخیره می‌شوند</li>
+        <li>• ممکن است سقف پیام روزانه اعمال شود تا سرویس برای همه در دسترس بماند</li>
+      </ul>
+      <a class="btn btn-primary btn-large" href="#chat">شروع رایگان</a>
+    </div>
+  </section>
+
+  <!-- ===================== faq ===================== -->
+  <section id="faq" class="section">
+    <h2>پرسش‌های پرتکرار</h2>
+    <div class="faq-list">
+      <details>
+        <summary>مینتیک چیست؟</summary>
+        <p>مینتیک یک دستیار هوش مصنوعی فارسی است که مدل‌های رایگان جهانی را از راه OpenRouter در یک صفحه ساده در دسترس می‌گذارد؛ فارسی می‌نویسی و فارسی جواب می‌گیری.</p>
+      </details>
+      <details>
+        <summary>استفاده از مینتیک رایگان است؟</summary>
+        <p>بله، در نسخه آزمایشی چت رایگان است. چون مدل‌ها رایگان‌اند، ممکن است سقف پیام روزانه وجود داشته باشد؛ اگر به سقف رسیدی، کمی بعد یا با یک مدل دیگر دوباره تلاش کن.</p>
+      </details>
+      <details>
+        <summary>فیلترشکن لازم است؟</summary>
+        <p>نه. مینتیک طوری ساخته شده که بدون فیلترشکن باز شود و کار کند.</p>
+      </details>
+      <details>
+        <summary>گفت‌وگوهایم کجا ذخیره می‌شوند؟</summary>
+        <p>تاریخچه گفت‌وگو فقط در مرورگر همین دستگاه تو ذخیره می‌شود و هر وقت خواستی می‌توانی آن را پاک کنی.</p>
+      </details>
+      <details>
+        <summary>کدام مدل را انتخاب کنم؟</summary>
+        <p>برای شروع همان «مینتیک هوشمند (خودکار)» را نگه دار؛ بهترین مدل رایگانِ در دسترس خودکار انتخاب می‌شود. برای کارهای خاص می‌توانی مدل‌های دیگر را هم امتحان کنی.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer-logo">Mintik<span>.</span></p>
+  <p>مینتیک — هوش مصنوعی فارسی، ساده و در دسترس همه.</p>
+  <p class="footer-small">mintik.loc.cc · نسخه آزمایشی</p>
 </footer>
-</div>
+
+<script src="app.js"></script>
 </body>
 </html>
